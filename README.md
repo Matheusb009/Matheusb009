@@ -33,7 +33,7 @@ Repository: https://github.com/Matheusb009/zapcare-ai-clinic-automation-case-stu
 ## Contact
 
 Email: zapcare.contato@gmail.com
-LinkedIn: [LinkedIn URL]
+LinkedIn: https://www.linkedin.com/in/matheus-bittencourtt/
 
 ---
 
@@ -72,4 +72,4 @@ Repositório: https://github.com/Matheusb009/zapcare-ai-clinic-automation-case-s
 ## Contato
 
 Email: zapcare.contato@gmail.com
-LinkedIn: [LinkedIn URL]
+LinkedIn: https://www.linkedin.com/in/matheus-bittencourtt/
